@@ -30,9 +30,9 @@ We can also give only access to the ressource that the user own. For example we 
 when we declaring the ability. 
 For example: 
 
-'can :edit, Player do |player|
+`can :edit, Player do |player|
 	user.player_id == player.id
-end'
+end`
 
 Before giving access to the edit action, we're checking if the user player_id is the player_id requested.
 
@@ -48,9 +48,9 @@ After you define the ability depending the role, we need to make sure that the c
 We can also use the abilities in views. For example, a user with the "normal" role cannot destroy an entity, but an "admin" can. We can add a verification dirrectly in the view to show or hide the link to destroy an entity depending if the user can do the action.
 Ex: 
 
-'<? if can? :destroy, entity %>
+`<? if can? :destroy, entity %>
 	[link to destroy an entity]
-<% end %>'
+<% end %>`
 
 We can also replace the can? by cannot? depending of the situation. As you can see we are specifying the entity. We specify it because we could have a verification in the ability.rb file. For example we could authorize the destruction of the entity from anybody if the creation date is 10 days ago.
 
