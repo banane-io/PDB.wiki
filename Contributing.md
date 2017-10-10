@@ -1,5 +1,3 @@
-# Contributing
-
 #### Naming conventions & formats
 
 Ruby style conventions - [Link](https://github.com/bbatsov/ruby-style-guide)
