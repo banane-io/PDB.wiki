@@ -1,3 +1,3 @@
 Welcome to the PDB wiki!
 
-Contributing
+Looking to contribute - See here - [Link](https://github.com/banane-io/PDB/wiki/Contributing)
